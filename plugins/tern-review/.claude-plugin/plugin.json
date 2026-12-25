@@ -1,0 +1,8 @@
+{
+  "name": "tern-review",
+  "description": "Review GitHub PRs with Claude beside you in Tern: ask about code you select, or get walked through the change",
+  "version": "0.1.0",
+  "author": { "name": "Darlan" },
+  "repository": "https://github.com/darlanjunior/tern-review",
+  "license": "MIT"
+}

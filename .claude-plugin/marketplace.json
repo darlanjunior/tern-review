@@ -1,0 +1,12 @@
+{
+  "name": "tern-review",
+  "description": "Review GitHub PRs with Claude beside you in Tern",
+  "owner": { "name": "Darlan" },
+  "plugins": [
+    {
+      "name": "tern-review",
+      "source": "./plugins/tern-review",
+      "description": "Review GitHub PRs with Claude beside you in Tern"
+    }
+  ]
+}
